@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Retro circle -->
+    <path
+        android:fillColor="#4DD0E1"
+        android:pathData="M54,22a32,32 0 1,0 0,64a32,32 0 1,0 0,-64z" />
+    <!-- Retro coral sparkle / H -->
+    <path
+        android:fillColor="#FF6F61"
+        android:pathData="M41,38h7v13h12v-13h7v32h-7v-13h-12v13h-7z" />
+    <!-- Sparkle dot -->
+    <path
+        android:fillColor="#FFF8E1"
+        android:pathData="M78,28l2,5l5,2l-5,2l-2,5l-2,-5l-5,-2l5,-2z" />
+</vector>

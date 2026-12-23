@@ -1,0 +1,16 @@
+# Android / Gradle
+android/.gradle/
+android/local.properties
+android/**/build/
+android/app/src/main/cpp/llama.cpp/
+*.apk
+*.aab
+*.iml
+.idea/
+
+# Python / Colab
+__pycache__/
+*.pyc
+.venv/
+outputs_*/
+*.gguf

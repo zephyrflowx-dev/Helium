@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Helium</string>
+    <string name="accessibility_service_description">Helium uses Accessibility only when you ask her to go back, go home, scroll, tap on-screen text, or take a screenshot.</string>
+    <string name="notification_listener_description">Helium reads and replies to your notifications only when you ask her to.</string>
+</resources>
