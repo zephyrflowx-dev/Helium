@@ -40,7 +40,6 @@ Java_com_helium_assistant_llm_LlamaBridge_nativeLoadModel(
     if (!path) return 0;
 
     llama_model_params mparams = llama_model_default_params();
-    mparams.use_mmap = true;
     mparams.n_gpu_layers = 0; // CPU only on Moto G35 5G (8 GB RAM)
 
     llama_model * model = llama_model_load_from_file(path, mparams);

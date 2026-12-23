@@ -243,7 +243,7 @@ fun HeliumAvatar(
                 else -> {
                     val smilePath = Path().apply {
                         moveTo(cx - r * 0.18f, mouthY - r * 0.02f)
-                        quadraticBezierTo(cx, mouthY + r * 0.16f, cx + r * 0.18f, mouthY - r * 0.02f)
+                        quadraticTo(cx, mouthY + r * 0.16f, cx + r * 0.18f, mouthY - r * 0.02f)
                     }
                     drawPath(
                         path = smilePath,
